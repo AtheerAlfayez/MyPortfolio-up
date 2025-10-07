@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Atheer Alfayez - Software Engineer Portfolio showcasing web development skills, projects, and experience"
+    />
+    <meta
+      name="keywords"
+      content="software engineer, web developer, portfolio, React, TypeScript, Next.js, Tailwind Css"
+    />
+    <title>Atheer Alfayez - Software Engineer</title>
+
+    <!-- External CSS Libraries -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <!-- Overlay for mobile sidebar -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Main Container -->
+    <div class="container">
+      <!-- Header Navigation -->
+      <header class="header">
+        <button
+          class="neu-btn menu-btn"
+          id="menuBtn"
+          aria-label="Open navigation menu"
+        >
+          <i class="fas fa-bars"></i>
+        </button>
+        <button
+          class="neu-btn theme-toggle"
+          id="themeToggle"
+          aria-label="Toggle dark/light theme"
+        >
+          <i class="fas fa-moon"></i>
+        </button>
+      </header>
+
+      <!-- Mobile Sidebar Navigation -->
+      <nav class="sidebar" id="sidebar" aria-label="Main navigation">
+        <div class="sidebar-header">
+          <button
+            class="neu-btn close-btn"
+            id="closeBtn"
+            aria-label="Close navigation menu"
+          >
+            <i class="fas fa-times"></i>
+          </button>
+        </div>
+
+        <div class="sidebar-profile">
+          <div class="sidebar-profile-image">
+            <img src="assets\imgs\ava.jpg" alt="Profile Image" />
+          </div>
+          <h2 class="sidebar-name">Atheer Alfayez</h2>
+          <p class="sidebar-title">Software Engineer</p>
+        </div>
+
+        <ul class="nav-links">
+          <li><a href="#profile" class="nav-link">Home</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#courses" class="nav-link">Courses</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+
+      <!-- Hero/Profile Section -->
+      <section id="profile" class="profile-section">
+        <h1 class="profile-name" data-aos="fade-up" data-aos-delay="200">
+          Atheer Alfayez
+        </h1>
+        <p class="profile-title" data-aos="fade-up" data-aos-delay="400">
+          Software Engineer
+        </p>
+
+        <a href="assets/CV.pdf" download="CV.pdf" type="application/octet-stream" target="_blank">
+          <button class="download-btn" data-aos="fade-up" data-aos-delay="600">
+            Download CV
+          </button>
+        </a>
+
+        <div class="social-links" data-aos="fade-up" data-aos-delay="800">
+          <a href="https://github.com/AtheerAlfayez" class="social-btn" aria-label="GitHub Profile">
+            <i class="fab fa-git-alt"></i>
+          </a>
+          <a href="http://linkedin.com/in/atheer-alfayez" class="social-btn" aria-label="LinkedIn Profile">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="atheeralfayez3@gmail.com" class="social-btn" aria-label="Email Contact">
+            <i class="fas fa-at"></i>
+          </a>
+        </div>
+      </section>
+
+      <!-- Education Section -->
+      <section id="education" class="education-section">
+        <h2 class="section-title" data-aos="fade-up">EDUCATION</h2>
+
+        <div class="education-card" data-aos="fade-up" data-aos-delay="200">
+          <h3 class="degree-title">
+            <span class="highlight">Bachelor's</span> Degree in Information Technology
+          </h3>
+          <p class="university-info">
+            Princess Nora Bint Abdulrahman University, College of Computer and
+            Information Sciences, Riyadh, Saudi Arabia
+          </p>
+          <p class="education-duration">2020 - 2024</p>
+        </div>
+      </section>
+
+      <div class="experience-cards">
+          <!-- Experience Card 1 -->
+          <div class="experience-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="experience-header">
+              <div class="experience-date">Jan 2025 - Aug 2025</div>
+              <div class="experience-title-text">
+                Tamheer as Web Developer King Abdullah Humanitarian Foundation – Riyadh, Saudi Arabia
+              </div>
+            </div>
+            <div class="experience-content">
+              <ul class="experience-list">
+                <li>Established several websites</li>
+                <li>Developed internal portal and dashboards using Next.js, React, and MongoDB</li>
+                <li>Implemented e-services for leave requests and approvals</li>
+                <li>Collaborated with HR to gather requirements and build user interfaces</li>
+                <li>Integrated REST APIs and optimized performance for smooth UX</li>
+                <li>Conducted testing and maintained code quality with CI/CD</li>
+                <li>Testing applications and websites</li>
+                <li>Client communication and support</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Experience Card 2 -->
+          <div class="experience-card" data-aos="fade-up" data-aos-delay="400">
+            <div class="experience-header">
+              <div class="experience-date">Jul 2024 - Nov 2024</div>
+              <div class="experience-title-text">
+                Tuwaiq  - Frontend developer | Riyadh
+              </div>
+            </div>
+            <div class="experience-content">
+              <ul class="experience-list">
+                <li>Developed Frontend developer web applications</li>
+                <li>Worked with React.js Next.js and TypeScript</li>
+                <li>Database design and management</li>
+                <li>API development and integration</li>
+                <li>Version control and team collaboration</li>
+              </ul>
+            </div>
+          </div>
+
+<section id="experience" class="experience-section">
+
+
+          
+          <!-- Experience Card 3 -->
+          <div class="experience-card" data-aos="fade-up" data-aos-delay="600">
+            <div class="experience-header">
+              <div class="experience-date">Jan 2024 - Jul 2024</div>
+              <div class="experience-title-text">
+                Frontend Developer | Royal Commission for Riyadh City Riyadh, Saudi Arabia
+              </div>
+            </div>
+            <div class="experience-content">
+              <ul class="experience-list">
+                <li>Developed a leave management system using Appian platform</li>
+                <li>Contributed to building dashboards and UI with Next.js, TypeScript and Tailwind CSS</li>
+                <li>Enhanced workflows and automated approval processes to streamline operations</li>
+                <li>Collaborated with cross-functional teams to gather requirements and deliver solutions</li>
+                <li>Performed testing and maintenance to ensure system efficiency and stability</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Technical Skills Section -->
+      <section id="skills" class="skills-section">
+        <h2 class="skills-title" data-aos="fade-up">
+          <span class="highlight">MY</span> SKILLS
+        </h2>
+
+        <div class="skills-container">
+          <!-- Frontend Skills -->
+          <div class="skill-item" data-aos="fade-up" data-aos-delay="100">
+            <div class="skill-info">
+              <span class="skill-name">HTML</span>
+              <span class="skill-percentage">100%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" data-width="100"></div>
+            </div>
+          </div>
+
+          <div class="skill-item" data-aos="fade-up" data-aos-delay="150">
+            <div class="skill-info">
+              <span class="skill-name">Tailwind CSS</span>
+              <span class="skill-percentage">100%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" data-width="100"></div>
+            </div>
+          </div>
+
+          <div class="skill-item" data-aos="fade-up" data-aos-delay="200">
+            <div class="skill-info">
+              <span class="skill-name">JavaScript</span>
+              <span class="skill-percentage">100%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" data-width="100"></div>
+            </div>
+          </div>
+
+          <div class="skill-item" data-aos="fade-up" data-aos-delay="250">
+            <div class="skill-info">
+              <span class="skill-name">React</span>
+              <span class="skill-percentage">100%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" data-width="100"></div>
+            </div>
+          </div>
+
+          <div class="skill-item" data-aos="fade-up" data-aos-delay="300">
+            <div class="skill-info">
+              <span class="skill-name">Next.js</span>
+              <span class="skill-percentage">100%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" data-width="100"></div>
+            </div>
+          </div>
+
+          <!-- Backend & Tools -->
+          <div class="skill-item" data-aos="fade-up" data-aos-delay="350">
+            <div class="skill-info">
+              <span class="skill-name">WordPress</span>
+              <span class="skill-percentage">50%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" data-width="50"></div>
+            </div>
+          </div>
+
+          <div class="skill-item" data-aos="fade-up" data-aos-delay="400">
+            <div class="skill-info">
+              <span class="skill-name">GitHub</span>
+              <span class="skill-percentage">50%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" data-width="50"></div>
+            </div>
+          </div>
+
+          <div class="skill-item" data-aos="fade-up" data-aos-delay="450">
+            <div class="skill-info">
+              <span class="skill-name">TypeScript</span>
+              <span class="skill-percentage">100%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" data-width="100"></div>
+            </div>
+          </div>
+
+          <div class="skill-item" data-aos="fade-up" data-aos-delay="500">
+            <div class="skill-info">
+              <span class="skill-name">REST API</span>
+              <span class="skill-percentage">100%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" data-width="100"></div>
+            </div>
+          </div>
+
+          <div class="skill-item" data-aos="fade-up" data-aos-delay="550">
+            <div class="skill-info">
+              <span class="skill-name">MongoDB</span>
+              <span class="skill-percentage">100%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" data-width="100"></div>
+            </div>
+          </div>
+
+          <div class="skill-item" data-aos="fade-up" data-aos-delay="600">
+            <div class="skill-info">
+              <span class="skill-name">Bootstrap</span>
+              <span class="skill-percentage">50%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" data-width="50"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+
+<section id="projects" class="projects-section">
+  <h2 class="projects-title"><span class="highlight">MY</span> PROJECTS</h2>
+
+  <div class="projects-container">
+     <!-- project cards ... -->
+  </div>
+</section>
+
+
+        <div class="projects-container">
+          <!-- Project Card 1 -->
+          <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="project-image">
+              <img
+                src="assets/imgs/e-commerce.png"
+                alt="E-commerce Website"
+              />
+            </div>
+            <div class="project-overlay">
+              <h3 class="project-title">E-commerce Website</h3>
+              <p class="project-description">
+                A modern e-commerce platform with product catalog, shopping cart, 
+                and secure payment integration for online retail businesses.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">MongoDB</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Card 2 -->
+          <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="project-image">
+              <img
+                src="assets/imgs/e-commerce-dashboard.png"
+                alt="E-commerce Dashboard"
+              />
+            </div>
+            <div class="project-overlay">
+              <h3 class="project-title">E-commerce Dashboard</h3>
+              <p class="project-description">
+                A comprehensive admin dashboard for e-commerce management with
+                real-time analytics, inventory tracking, and order management.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">Next.js</span>
+                <span class="tech-tag">TypeScript</span>
+                <span class="tech-tag">Tailwind CSS</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Card 3 -->
+          <div class="project-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="project-image">
+              <img
+                src="assets/imgs/restaurant.png"
+                alt="Restaurant Website"
+              />
+            </div>
+            <div class="project-overlay">
+              <h3 class="project-title">Restaurant Website</h3>
+              <p class="project-description">
+                An elegant restaurant website featuring menu display, online 
+                reservations, and beautiful food photography with modern design.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">TypeScript</span>
+                <span class="tech-tag">Tailwind CSS</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Card 4 
+          <div class="project-card" data-aos="fade-up" data-aos-delay="400">
+            <div class="project-image">
+              <img
+                src="assets/imgs/real-time-chat-app.png"
+                alt="Real-time Chat Application"
+              />
+            </div>
+            <div class="project-overlay">
+              <h3 class="project-title">Real-time Chat App</h3>
+              <p class="project-description">
+                A modern real-time chat application with instant messaging, 
+                user authentication, and responsive design for seamless communication.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">Socket.io</span>
+                <span class="tech-tag">Node.js</span>
+              </div>
+            </div>
+          </div>           -->
+
+          <!-- Project Card 5 
+          <div class="project-card" data-aos="fade-up" data-aos-delay="500">
+            <div class="project-image">
+              <img
+                src="assets/imgs/portfolio.png"
+                alt="Portfolio Website"
+              />
+            </div>
+            <div class="project-overlay">
+              <h3 class="project-title">Portfolio Website</h3>
+              <p class="project-description">
+                A responsive portfolio website showcasing creative projects with
+                smooth animations and modern neumorphic design principles.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+            </div>
+          </div>            -->
+
+          <!-- Project Card 6 -->
+          <div class="project-card" data-aos="fade-up" data-aos-delay="600">
+            <div class="project-image">
+              <img
+                src="assets\imgs\DB R.png"
+                alt="Rawiah Dashboard"
+              />
+            </div>
+            <div class="project-overlay">
+              <h3 class="project-title">Rawiah Dashboard</h3>
+              <p class="project-description">
+                A modern admin dashboard built with Next.js, TypeScript, and Tailwind CSS.
+                Features include data visualization, user management, and responsive design.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">Next.js</span>
+                <span class="tech-tag">TypeScript</span>
+                <span class="tech-tag">Tailwind CSS</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Card 7 -->
+          <div class="project-card" data-aos="fade-up" data-aos-delay="700">
+            <div class="project-image">
+              <img
+                src="assets\imgs\kahf 1.png"
+                alt="KAHF Application"
+              />
+            </div>
+            <div class="project-overlay">
+              <h3 class="project-title">KAHF Application</h3>
+              <p class="project-description">
+                A full-stack web application built with Next.js, TypeScript, Tailwind CSS,
+                MongoDB, Node.js, Express, and REST API for comprehensive functionality.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">Next.js</span>
+                <span class="tech-tag">TypeScript</span>
+                <span class="tech-tag">Tailwind CSS</span>
+                <span class="tech-tag">MongoDB</span>
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">Express</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Professional Certifications Section -->
+       <!-- Professional Certifications Section -->
+      <section id="courses" class="courses-section">
+        <h2 class="courses-title" data-aos="fade-up">
+          <span class="highlight">MY</span> COURSES
+        </h2>
+
+        <div class="courses-container">
+          <div class="course-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="course-content">
+              <ul class="course-list">
+                <li class="course-item">Tuwaiq Frontend developer Certificate</li>
+                <li class="course-item">ITIL® 4 Foundation, PeopleCert </li>
+                <li class="course-item">
+                  Front End Development
+                </li>
+                <li class="course-item">
+                 Tamheer Training Certificate
+                </li>
+                <li class="course-item">WordPress Development</li>
+                <li class="course-item">Data Analysis</li>
+                
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Form Section -->
+      <section id="contact" class="contact-section">
+        <h2 class="contact-title" data-aos="fade-up">
+          <span class="highlight">CONTACT</span> ME
+        </h2>
+
+        <div class="contact-container">
+          <form class="contact-form"
+      action="https://formspree.io/f/xldlkqwn"
+      method="POST"
+      data-aos="fade-up" data-aos-delay="100">
+
+  <div class="form-group">
+    <label for="name" class="sr-only">Your Name</label>
+    <input type="text" id="name" name="name" class="form-input" placeholder="Your name" required>
+  </div>
+
+  <div class="form-group">
+    <label for="email1" class="sr-only">Your Email</label>
+    <input type="email" id="email1" name="email" class="form-input" placeholder="Your email" required>
+    
+  </div>
+
+  <div class="form-group">
+    <label for="subject" class="sr-only">Subject</label>
+    <input type="text" id="subject" name="subject" class="form-input" placeholder="Subject" required>
+  </div>
+
+  <div class="form-group">
+    <label for="message" class="sr-only">Your Message</label>
+    <textarea id="message" name="message" class="form-textarea" placeholder="Your message" rows="8" required></textarea>
+  </div>
+
+  <button type="submit" class="send-btn">Send Message</button>
+</form>
+</section>
+
+
+    <!-- Project Modal -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal-container" id="modalContainer">
+            <button class="modal-close-btn" id="modalCloseBtn">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-content">
+                <div class="modal-image">
+                    <img id="modalImage" src="" alt="Project Image" />
+                </div>
+                <div class="modal-info">
+                    <h3 id="modalTitle" class="modal-title"></h3>
+                    <p id="modalDescription" class="modal-description"></p>
+                    <div id="modalTech" class="modal-tech"></div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer Start -->
+    <footer class="footer">
+        <p>&copy; <span id="currentYear"></span> Created By Eng.Atheer Alfayez | 
+            <span>All Rights Reserved.</span>
+        </p> </footer>
+
+        <button id="backToTop" title="Go to top">↑</button>
+
+    <!-- External Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="assets/script.js"></script>
+    
+  </body>
+</html>
